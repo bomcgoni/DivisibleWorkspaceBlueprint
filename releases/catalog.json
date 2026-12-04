@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "fixture": false,
+  "releases": [
+    {
+      "tag": "0.10.3",
+      "publishedAt": "2026-10-29T17:30:12Z",
+      "manifestSha256": "4bcf5e1c05ffd5c3dba91c7c310cfe082ca4b7861bf282ca8e35a4f4ffd6b77b",
+      "files": [
+        {
+          "name": "DWS_Core.js",
+          "scope": "primary",
+          "sha256": "acb47f24bab359ebaef14d001fc18f1223dd097f39b475b3cd4aec6a46f90c45"
+        },
+        {
+          "name": "DWS_Audio.js",
+          "scope": "primary",
+          "sha256": "a8829f70cb3d26a60d7f6540ef4d432dcaea918ac3556723aefbdcfbf745771e"
+        },
+        {
+          "name": "DWS_Images.js",
+          "scope": "primary",
+          "sha256": "00b0d63c7afc27dc0f5de12c6cacc3a27f52835d8dc4dd813514e55fbaa56bee"
+        },
+        {
+          "name": "DWS_Node.js",
+          "scope": "node",
+          "sha256": "da09523a2676c1f2d8be4e45c5c2f823a94c0ae9e71180f8c8b0573202aa7de9"
+        }
+      ]
+    },
+    {
+      "tag": "0.10.2",
+      "publishedAt": "2026-10-23T20:01:28Z",
+      "manifestSha256": "9db3d15d24781bb4fbccd8906b38d22594d0ad1ccf3ba2cfa4a3a7c9a54c593d",
+      "files": [
+        {
+          "name": "DWS_Core.js",
+          "scope": "primary",
+          "sha256": "acb47f24bab359ebaef14d001fc18f1223dd097f39b475b3cd4aec6a46f90c45"
+        },
+        {
+          "name": "DWS_Audio.js",
+          "scope": "primary",
+          "sha256": "a8829f70cb3d26a60d7f6540ef4d432dcaea918ac3556723aefbdcfbf745771e"
+        },
+        {
+          "name": "DWS_Images.js",
+          "scope": "primary",
+          "sha256": "a82d21a7ad0e792f7ceb1605d7a1ef1b24f7f33d0759647712f9fe94ac87ffb3"
+        },
+        {
+          "name": "DWS_Node.js",
+          "scope": "node",
+          "sha256": "da09523a2676c1f2d8be4e45c5c2f823a94c0ae9e71180f8c8b0573202aa7de9"
+        }
+      ]
+    }
+  ]
+}
